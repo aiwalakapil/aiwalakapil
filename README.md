@@ -5,7 +5,7 @@ Most of my videos are made with **Claude Code + Remotion**, edited by talking to
 
 ### 🎓 What I'm building
 - **AI Creator Masterclass**: 26 lectures, 100% free, in Hindi. From your first reel to editing for clients.
-- **AI Wala Kapil Studio**: free Claude Code skills for video creators (auto-cut, captions, sound effects, audio mastering, course graphics). *Coming soon.*
+- **[AI Wala Kapil Studio](https://github.com/aiwalakapil/awk-studio)**: free Claude Code skills for video creators (auto-cut, captions, sound effects, audio mastering, course graphics).
 - **100 Din series**: one AI skill for creators, every day, on Instagram and YouTube.
 
 ### 🛠 Tools I use
