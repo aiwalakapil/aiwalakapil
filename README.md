@@ -1,15 +1,27 @@
 ## Hi, I'm Kapil 👋
 
-I teach creators to make videos with AI: scripts, voice, editing and growth, from a phone or a laptop.
-Most of my videos are made with **Claude Code + Remotion**, edited by talking to AI instead of dragging clips on a timeline.
+**I help creators and businesses do it all with AI**: faster, cheaper, and without being an expert in every tool.
+I teach in Hindi, and most of my work runs on **Claude Code**.
 
-### 🎓 What I'm building
-- **AI Creator Masterclass**: Class 0 + 8 live classes (every Saturday + Sunday), 100% free, in Hindi. From your first reel to editing for clients.
-- **[AI Wala Kapil Studio](https://github.com/aiwalakapil/awk-studio)**: free Claude Code skills for video creators (auto-cut, captions, sound effects, audio mastering, course graphics).
-- **100 Din series**: one AI skill for creators, every day, on Instagram and YouTube.
+### 🤖 What I do with AI
+| | |
+|---|---|
+| 🎬 **Content** | Video editing, reels, YouTube videos, scripts, voiceovers |
+| 📈 **Growth** | Instagram growth, YouTube growth, SEO, social media management |
+| 📱 **Build** | Mobile apps, websites, web apps, AWS cloud setup |
+| 🎨 **Design** | Graphic design, mobile app UI/UX design, thumbnails, carousels |
+
+### 🎁 Free tools I've built
+- **[AI Wala Kapil Studio](https://github.com/aiwalakapil/awk-studio)**: Claude Code skills for video editing (auto-cut, captions, effects, sound, audio mastering)
+- **[AWK Insta Pack](https://github.com/aiwalakapil/awk-insta)**: Claude Code skills to grow on Instagram (audit, best time, reel ideas, edit review, captions, replies, weekly report)
+- More packs coming: YouTube, SEO, LinkedIn
+
+### 🎓 Learn with me
+- **AI Creator Masterclass**: free, in Hindi. Class 0 on Sat 28 Nov, then every Sat + Sun at 7 PM till 26 Dec.
+- **100 Din series**: one AI skill every day on Instagram and YouTube.
 
 ### 🛠 Tools I use
-Claude · Claude Code · Remotion · ElevenLabs · ffmpeg · whisper.cpp · Instagram Edits · Canva
+Claude · Claude Code · Remotion · ElevenLabs · ffmpeg · whisper.cpp · Canva · AWS
 
 ### 📲 Follow along
 [![Instagram](https://img.shields.io/badge/Instagram-@aiwalakapil-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/aiwalakapil)
