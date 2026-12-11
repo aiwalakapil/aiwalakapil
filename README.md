@@ -3,6 +3,9 @@
 **I help creators and businesses do it all with AI**: faster, cheaper, and without being an expert in every tool.
 I teach in Hindi, and most of my work runs on **Claude Code**.
 
+### 💼 Hire me
+I build mobile apps, websites, AWS setups and AI products, and edit videos. **[See my portfolio](https://github.com/aiwalakapil/kapil-portfolio)** (live apps, AWS architecture, sample reels) or email **[aiwalakapil@gmail.com](mailto:aiwalakapil@gmail.com)**.
+
 ### 🤖 What I do with AI
 | | |
 |---|---|
