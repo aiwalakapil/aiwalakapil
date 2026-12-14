@@ -21,7 +21,7 @@ I build mobile apps, websites, AWS setups and AI products, and edit videos. **[S
 
 ### 🎓 Learn with me
 - **AI Creator Masterclass**: free, in Hindi. Class 0 on Sat 28 Nov, then every Sat + Sun at 7 PM till 26 Dec.
-- **100 Din series**: one AI skill every day on Instagram and YouTube.
+- **100 Days series**: one AI skill every day on Instagram and YouTube.
 
 ### 🛠 Tools I use
 Claude · Claude Code · Remotion · ElevenLabs · ffmpeg · whisper.cpp · Canva · AWS
